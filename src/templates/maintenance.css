@@ -1,0 +1,15 @@
+.maintenance { display: grid; gap: 16px }
+.btn { background: #1976d2; color: #fff; border: 0; border-radius: 8px; padding: 8px 12px; font-weight: 600 }
+.table-wrap { overflow: auto }
+.table { width: 100%; border-collapse: collapse }
+.table th, .table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--border) }
+.table thead th { font-weight: 600; color: var(--muted); background: #f8fafc }
+.pill { display: inline-block; padding: 4px 8px; border-radius: 999px; font-size: 12px; color: #fff }
+.pill.amber { background: var(--amber) }
+.pill.green { background: var(--green) }
+.pill.red { background: var(--red) }
+.actions-cell { display: flex; gap: 8px }
+.btn.small { padding: 6px 10px }
+.btn.gray { background: var(--border); color: var(--text) }
+.btn.amber { background: var(--amber); color: #fff }
+.btn.red { background: var(--red); color: #fff }

@@ -1,0 +1,10 @@
+.sidebar { position: sticky; top: 0; align-self: start; height: calc(100vh - 56px); background: var(--sidebar); color: #d1d5db; padding: 16px 12px; overflow-y: auto }
+.compose-wrap { padding: 6px 0 16px }
+.compose { width: 100%; background: #10b981; color: #fff; border: 0; border-radius: 8px; padding: 10px 12px; font-weight: 600 }
+.nav { display: grid; gap: 8px }
+.nav-item { display: inline-flex; align-items: center; gap: 8px; padding: 10px 12px; border-radius: 6px; color: #d1d5db; text-decoration: none; }
+.nav-item.active, .nav-item:hover { background: #1f2937; color: #fff }
+
+@media (max-width: 1024px) {
+  .sidebar { display: none }
+}
